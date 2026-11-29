@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "red_king_laser",
+  "version": "${version}",
+  "name": "Red King Laser",
+  "description": "A cinematic crimson energy effect for the player's hand.",
+  "authors": ["Infinit51"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.infinit51.redking.RedKingLaser"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
